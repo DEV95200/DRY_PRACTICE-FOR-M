@@ -1,9 +1,4 @@
 <?php
-/**
- * Génère un formulaire de contact réutilisable
- * @param array $fields Tableau associatif des champs du formulaire
- * @return string HTML du formulaire
- */
 function genererFormulaire($fields) {
     $html = '<form method="post" action="#">';
     $html .= '<div class="fields">';
